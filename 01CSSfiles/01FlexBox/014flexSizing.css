@@ -1,0 +1,50 @@
+/* flex-basis --> specifies the initial length of a flexible item. */
+
+.container{
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    display: flex;
+    /* justify-content: center; */
+}
+
+.box{
+    background-color: olivedrab;
+    border: 1px solid black;
+    width: 150px;
+    height: 50px;
+    
+}
+#one{
+    /* flex-basis: 100px; */
+}
+
+
+/* flex-grow --> It specifies how much the item will grow relative to the rest of the flexible items inside the same container.
+Note: If the element is not a flexible item, the flex-grow property has no effect. */
+
+/* #five{
+    min-width: 250px;
+    flex-grow: 1;
+}
+
+#three{
+    max-width: 140px;
+    flex-grow: 1; 
+}*/
+
+
+
+/* flex-shrink  --> specifies how the item will shrink relative to the rest of the flexible items inside the same container.
+
+Note: If the element is not a flexible item, the flex-shrink property has no effect.
+
+It works only when the items overflow. So I will increase the width of all the elements*/
+
+#two{
+    flex-shrink: 5;
+}
+
+#four{
+    flex-shrink: 3;
+}

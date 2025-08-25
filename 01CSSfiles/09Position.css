@@ -1,0 +1,72 @@
+/*
+Position Property -: It sets how an element is positioned in a document.
+The top, right, bottom, and left properties determine the final location of positioned elements.
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: aqua;
+}
+section{
+    border: 2px solid black;
+    margin: 10px;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    text-align: center;
+    border: 2px solid black;
+    margin: 20px;
+    display: inline-block;
+}
+
+/* Static - The top, right, bottom, left and z-index properties have no effect. This is default value */
+#static{
+    background-color: yellow;
+    position: static;
+    top: 100px; 
+    left: 100px;
+
+}
+
+/* Relative - the offset is RELATIVE TO ITSELF based on the values of top, right, bottom, and left. */
+#relative{
+    background-color: red;
+    position: relative;
+    top: 100px;
+    left: 300px;
+
+}
+/* Absolute - The element is removed from the normal document flow, and no space is created for the element in the page layout.
+It is positioned RELATIVE TO ITS CLOSEST POSITIONED ANCESTOR, if any: otherwise, it is placed relative to the initial containing block.
+*/
+/* 
+.absoluteSection{
+    position: relative;
+} 
+*/
+#absolute{
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+/* Fixed - The element is removed from the normal document flow, and no space is created for the element in the page layout.
+It is positioned RELATIVE TO THE INITIAL CONTAINING BLOCK established by the viewport.
+*/
+#fixed{
+    background-color: blue;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}
+
+
+/* IMPORTANT NOTE:- When you use position: fixed;, the element is removed from the document flow, and its width will no longer automatically be based on its parent. Instead, the width will shrink to fit the content inside unless you explicitly set a width like 100%.
+
+Go to (Experiment number 5) to see the explanation
+*/

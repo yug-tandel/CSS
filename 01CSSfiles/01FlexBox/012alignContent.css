@@ -1,0 +1,39 @@
+/* This property aligns the entire group of items inside a container when there’s extra space along the cross axis, but only when there are multiple rows or columns of items (i.e., when the items wrap). */
+
+
+/* align-content without flex-box
+--> you can use align-content without flex-box but if you want to use it with flex-box, you have to give flex-wrap: wrap;
+*/
+.container{
+    height: 800px;
+    width: 800px;
+    border: 2px solid black;
+    align-content: center;
+}
+
+.five{
+    font-size: 30px;
+}
+
+.box{
+    background-color: red;
+    border: 2px solid black;
+    height: 50px;
+    width: 100px;
+    text-align: center;
+    align-content: center;
+}
+
+
+/* align-content with flex-box and flex-wrap: wrap;
+
+--> align-content works like justify-content in the cross axis when flex-wrap: wrap;
+*/
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    align-content:flex-start;
+    align-content: flex-end;
+    align-content: center;
+    
+}

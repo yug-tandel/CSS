@@ -1,0 +1,90 @@
+h2{
+    background-color: cyan;
+    color: red;
+    font-size: 50px;
+}
+
+.container{
+    height: 200px;
+    border: 2px solid black;
+    
+}
+
+/* NOTE:- display: inline;  --> the WIDTH & HEIGHT applied on the INLINE element will be Ignored also, the MARGIN & PADDING of top & bottom will be Ignored. 
+--> inline elements only take up as much width as their content.
+
+--> Inline elements behave like text, so if the content of an inline element is too wide for its container, it will naturally wrap to the next line, just like words do when they reach the end of a paragraph.
+
+When to use display: inline; ?
+--> Inserting elements into text
+--> Links, buttons, icons in-line with text
+*/
+
+
+
+/* display: inline-block;
+-->It allows elements to sit next to each other (inline) like inline elements.
+-->But at the same time, you can control their width, height, margin and padding like a block element
+*/
+.box{
+    margin: 10px;
+    display: inline-block;
+    border: 2px solid black;
+    height: 100px;
+    width:100px;
+    background-color: green;
+}
+
+
+/* Relative Unit(Percentage %) */
+h1{
+    border: 2px solid black;
+    /* width will be set relative to the parent element (here, body) */
+    width: 50%;
+}
+
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: pink;
+}
+
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: cornflowerblue;
+    margin-top: 10%;      /*relative to parent size*/
+}
+
+
+
+
+/* Relative Unit (em)  --> a unit of measurement that indicates the size of something relative to the font size */
+.outer{
+    font-size: 20px;
+}
+
+.inner{
+    font-size: 2em;
+    padding:1em;
+}
+
+button{
+    font-size: 50px;
+    border-radius: 20px;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+}
+
+
+/* Relative Unit (rem)  --> a unit of measurement that stands for "root em". It's used to set the size of an element relative to the font size of the root element, which is usually the HTML element.*/
+
+section{
+    font-size: 20px;
+}
+div {
+    /* Drawback of em (snowball effect) */
+    /* font-size: 2em; */
+    font-size: 2rem;
+}
+

@@ -1,0 +1,22 @@
+/* align-self aligns an individual item along the cross axis within its row or column */
+.container{
+    width: 500px;
+    height: 700px;
+    border: 2px solid black;
+    display: flex;
+    /* align-self overrides align-items property */
+    align-items: center;      
+
+}
+
+.box{
+    border: 2px solid black;
+    background-color: olive;
+    width: 50px;
+    height: 100px;
+
+}
+
+#five{
+    align-self: flex-end;
+}

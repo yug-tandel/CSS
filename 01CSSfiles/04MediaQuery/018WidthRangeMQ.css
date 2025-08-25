@@ -1,0 +1,40 @@
+.box{
+    background-color: orangered;
+    border: 2px solid black;
+    width: 100%;
+    height: 200px;
+}
+
+@media (min-width:800px) and (max-width:1000px){
+    .box{
+        background-color: green;
+        color: whitesmoke;
+    }
+}
+
+@media (min-width:400px) and (max-width:600px){
+    .box{
+        width: 200px;
+        height: 400px;
+        background-color: pink;
+    }
+}
+
+@media (max-width:400px){
+    .box{
+        background-color: red;
+        color: white;
+        width: 100px;
+        height: 100px;
+    }
+}
+
+
+/* Device Landscape mode (Rotate) */
+/* @media (orientation:landscape) {
+    .box{
+        background-color: black;
+        color: white;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+} */

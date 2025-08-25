@@ -1,0 +1,54 @@
+.violet{
+    background-color: violet;
+}
+.indigo{
+    background-color: indigo;
+}
+.blue{
+    background-color: blue;
+}
+.green{
+    background-color: green;
+}
+.yellow{
+    background-color: yellow;
+}
+.orange{
+    background-color: orange;
+}
+.red{
+    background-color: red;
+}
+
+.container{
+    height: 400px;
+    width: 800px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    flex-direction: row-reverse;
+    flex-direction: column;
+    flex-direction: column-reverse;
+}
+
+.container div{
+    color: white;
+    text-align: center;
+    width: 300px;
+    /* height: 50px; */
+}
+
+/* justify content - Tells how the browser DISTRIBUTE SPACE between and around content item along the main-axis */
+.container{
+    flex-direction: row;            /*default*/
+    justify-content: flex-start;    /*default*/
+    justify-content: center;
+    /* 
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly; */
+    /* flex-wrap: nowrap;
+    flex-wrap: wrap-reverse; */
+    flex-wrap: wrap;
+ 
+}

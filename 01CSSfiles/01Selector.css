@@ -1,0 +1,78 @@
+/* universal selector */
+* {
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* Element selector */
+ h3 {
+    color:purple;
+ }
+ 
+ h1 {
+    color:#b92b27;
+    
+ }
+
+ /* Id Selector */
+ #login{
+    background-color: white;
+ }
+
+ #signup{
+    background-color: #b92b27;
+    color: white;
+ }
+
+ /* Class selector */
+ .upvote{
+    background-color: green;
+    color: aliceblue;
+ }
+
+ /* Descendant selector */
+ .post a{
+   color:purple;
+   background-color: yellow;
+ }
+
+ nav ul li a{
+   color: pink;
+ }
+
+
+ /*Adjacent Sibling Combinator */
+ p + h3{                   /* --> Heading3 that comes immediately after any paragraph*/
+   text-decoration: red underline;
+ }
+
+ .upvote + button{         /* --> button that comes immediately after "upvote" class */
+   background-color: cornflowerblue;
+   color: blue;
+ }
+
+
+
+ /* Child Combinator */
+ 
+ div > input{              /* --> select all the inputs which are direct children of div */
+   background-color: rgb(232, 180, 163);
+
+ }
+
+ div >.userpass::placeholder{
+   color: black;
+ }
+
+
+ /* Attribute Selector --> Selects elements based on the presence or value of a given attribute*/
+ input[type="text"] {
+   color: yellow;
+ }
+
+ input[type="password"] {
+   color: white;
+ }
+
+ input[type] {
+   background-color: black;
+ }

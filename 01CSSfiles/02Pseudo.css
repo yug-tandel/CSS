@@ -1,0 +1,55 @@
+/* Pseudo Class --> A Keyword added to a selector that specifies a special state of the selected element(s) */
+button:hover{
+    background-color: black;
+    color: white;
+}
+
+h3:hover{
+    text-decoration: underline;
+}
+
+button:active{
+    background-color: darkorange ;
+    color: black;
+}
+
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+
+.post:nth-of-type(2n){          /*read more on mdn website*/
+    background: blanchedalmond;
+}
+
+/* Pseudo Elements  --> A keyword added to a selector that lets you style a specific part of the selected element(s) */
+h1::first-letter{
+    color: blue;
+
+}
+
+div + p::first-line{
+    color: orangered;
+}
+
+div + p + br + p::selection{
+    background-color: lawngreen;
+    color: rgb(0, 0, 240);
+}
+
+
+/* Cascading  --> Select CSS declarations in order to determine the correct values for CSS properties.*/
+h3{
+    background-color: blue;
+}
+h3{
+    background-color: yellowgreen;
+}
+
+
+
+/* Selector Specificity  --> Spefificity is an algorithm that calculates the weight that is applied to a given CSS declaration 
+
+--] inline style > id > class > element
+study more about it in on mdn
+*/

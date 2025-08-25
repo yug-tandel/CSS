@@ -1,0 +1,39 @@
+.box{
+    background-color: orange;
+    width: 300px;
+    height: 100px;
+ 
+    animation-name: boxAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-direction: normal;   
+
+    /* animation shorthand */
+    animation: boxAnimation 2s ease-in-out 0s infinite normal;
+}
+
+/* If you want to apply properties when hovering */
+/* .box:hover{
+    animation-name: boxAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-direction: normal;
+} */
+
+@keyframes boxAnimation{
+    from{
+        background-color: green;
+        font-size: 20px;
+    }
+    to{
+        background-color: blue;
+        font-size: 40px;
+        color: white;
+        border-radius: 25px;
+    }
+}
+

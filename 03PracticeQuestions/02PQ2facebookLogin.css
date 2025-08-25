@@ -1,0 +1,23 @@
+/* 
+* Set font family of entire document of Courier New
+* Set text color for all h1 headings to #1b74e4
+* Set background color of search button to black & text to white
+* Set background color of login & signUp button to aqua.
+*/
+
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    color: #1b74e4;
+}
+
+#searchbtn{
+    background-color: black;
+    color: white;
+}
+
+.userbtn {
+    background-color: aqua;
+}

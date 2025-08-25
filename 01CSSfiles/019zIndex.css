@@ -1,0 +1,27 @@
+/* Z-index does not work in without position. Also the position should not be STATIC or DEFAULT 
+Jiski z-index value zyaada hogi utna hi wo Baahaar ki side dikhega. Aur jinkin value kam hogi wo utna hi Andar ki side Zyaada jaayega
+
+Also the default value of z-index is 0
+*/
+.box{
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+.one{
+    background-color: red;
+    position: relative;
+    z-index: 2;
+}
+
+.two{
+    background-color: blue;
+    position: relative;
+    bottom: 50px;
+    z-index: 1;
+}
+
+.three{
+    background-color: green;
+}

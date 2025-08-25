@@ -1,0 +1,40 @@
+/*
+What it does: This property aligns individual items inside a container along the cross axis (the axis perpendicular to the main axis). If the main axis is horizontal, the cross axis is vertical, and vice versa.
+*/
+
+
+/* align-item with flex-wrap: nowrap; (by default nowrap) */
+.container{
+    height: 800px;
+    width: 800px;
+    border: 2px solid black;
+    display: flex;
+    align-items: flex-start;
+    align-items: baseline;    /*base of the content inside the item will be align in same line*/
+    align-items: flex-end;
+    align-items: center;
+}
+
+/* align-item with flex-wrap : wrap; */
+.container{
+    flex-wrap: wrap;
+    align-items: first baseline; /* flex-start + baseline */
+    align-items: last baseline; /* flex-end + baseline */
+    align-items: flex-start;   /* space evenly + flex-start */
+    align-items: flex-end;   /* space evenly + flex-end */
+    align-items: center;    /* space around + center */
+
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+    border: 1px solid black;
+}
+
+.four{
+    /* width: 50px;     */
+    /* height: 50px; */
+    font-size: 50px;
+}

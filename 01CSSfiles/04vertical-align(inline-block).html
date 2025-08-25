@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="04vertical-align(inline-block).css">
+</head>
+<body>
+    <h1>Problem</h1>
+    <h2>By default, elements with <span style="color: orangered;">display: inline-block</span> are aligned vertically based on the baseline of their content. So, if one of the boxes has content (text) and the other doesn't, the box with content aligns its baseline with the empty box, which causes it to appear lower.</h2>
+
+    <h1>Solution</h1>
+    <h2>To prevent this behavior and keep both boxes aligned on the same level, you can explicitly set their vertical alignment using the <span style="color: orangered;">vertical-align</span> property.</h2>
+    <div class="container">
+        <div class="box" style="background-color:orange ;" >first box</div>
+        <div class="box" style="background-color: greenyellow ;" ></div>
+    </div>
+    <br>
+    <br>
+    
+    <h3 style="color: blueviolet;">NOTE-: If you remove <span style="color: orangered;">vertical-align</span> then, the BASELINE of the content of non-empty box will be align with the BASELINE of the empty box</h3>
+</body>
+</html>

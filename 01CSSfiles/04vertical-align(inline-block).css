@@ -1,0 +1,14 @@
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    text-align: center;
+    border: 2px solid black;
+    margin: 20px;
+    display: inline-block;
+
+    /* If you remove this property the box that has content will be aligns with content-less box according to It's content baseline
+    Simply - the BASELINE of the content of non-empty box will be align with the BASELINE of the empty box
+    */
+    vertical-align: top; /*Add this*/
+}

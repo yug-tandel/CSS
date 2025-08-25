@@ -1,0 +1,14 @@
+h1 {
+    color: rebeccapurple;
+    text-align: center;
+}
+
+h3 {
+    text-decoration: underline black;
+    color: blue;
+}
+
+li{
+    background-color: black ;
+    color: green;
+}

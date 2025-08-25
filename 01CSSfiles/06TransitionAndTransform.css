@@ -1,0 +1,95 @@
+/* Transitions --> Transitions enable you to define the transition between two states of an element */
+
+.box1{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    transition-duration: 2s;
+    transition-delay: 1s;
+}
+
+.box1:hover{
+    background-color: black;
+    border-radius: 50%;
+}
+
+.box2{
+    margin: 0 auto;
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+    transition: margin-top 2s ease-in-out 0.2s;
+}
+.box2:hover{
+    margin-top: 400px;
+    background-color: blue;
+    
+}
+
+/* Transform  --> this property lets you rotate, scale, skew, or translate an element. */
+section{
+    margin-top: 100px;
+}
+
+.container{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    border: 2px solid black;
+    margin: 10px;
+}
+/* (i) Rotate */
+#one{
+    background-color: #606c38;
+    transform: rotate(45deg);
+}
+/* (ii) scale */
+#two{
+    background-color: #283618;
+    color: white;
+    transform: scaleX(0.5);                 /*scaleX --> width(x-axis)*/
+    transform: scaleY(0.5);                  /*scaleY --> height(y-axis)*/
+    transform: scale(0.5);                  /*Both width & height same value*/
+    /* transform: scale(0.5, 1.5); */       /* Different width & height respectively */
+}
+/* (iii) translate */
+#three{
+    background-color: #fefae0;
+    /* transform: translateX(100px); */
+    /* transform: translateY(100px); */
+    transform: translate(150px,100px);   
+}
+/* (iv) skew */
+#four{
+    background-color: #dda15e;
+    transform: skew(30deg);
+}
+/* All transform together */
+#five{
+    background-color: #bc6c25;
+    transform: rotate(30deg) translateX(100px) scale(1.2) skew(10deg, 10deg);
+}
+
+
+
+
+/* Box shadow --> It adds shadow around an element's frame.*/
+
+#box{
+    border: 2px solid red;
+    padding: 20px;
+}
+
+.shadow{
+    padding: 20px;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: blue;
+    box-shadow: 2px 2px 8px black;
+    margin: 0 auto;
+}
+

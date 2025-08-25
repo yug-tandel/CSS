@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container {
+            width: 800px;
+            border: 2px solid black;
+          display: flex;
+          align-content: center;
+          flex-wrap: wrap; /* Allows items to wrap into multiple rows */
+          align-items: flex-start; /* Aligns items at the top of their rows by default */
+          height: 200px; /* Some height for visualizing alignment */
+        }
+        .special-item {
+          align-self: flex-end; /* Aligns only Item 2 at the bottom of its row */
+        }
+        .container div{
+            border: 2px solid black;
+            background-color: burlywood;
+        }
+        </style>
+</head>
+
+<body>
+    <div class="container">
+        <div>Item 1</div>
+        <div class="special-item">Item 2</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>
+        <div>Item 3</div>
+        <div>Item 4</div>   
+    </div>
+</body>
+
+</html>

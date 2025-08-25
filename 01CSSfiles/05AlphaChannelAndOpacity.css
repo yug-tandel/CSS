@@ -1,0 +1,19 @@
+.alpha{
+    color: white;
+    height: 400px;
+    width: 400px;
+    background-color: rgba(38, 0, 255, 0.918);    /*last column decides the opacity of color(0 - 1)*/
+    background-color:#03045eff;        /*last 2 characters decides the opacity of colors*/
+}
+
+.container .opacity{
+    height: 400px;
+    width: 400px;
+    background-color: #0077b6ff;
+    /* It decides the opacity of whole the element */
+    opacity: 0.8;      /*opacity range form 0 - 1*/
+}
+
+
+
+ 
